@@ -1,0 +1,21 @@
+antecedents,support,confidence,lift,leverage,conviction
+"{model=llama-2-13b-chat, rlen=long, task=Data2txt, temp=0.7}",0.0168,0.9961,2.2364,0.0093,140.8698
+"{model=llama-2-13b-chat, nov=mid, task=Data2txt, temp=0.7}",0.0137,0.9952,2.2344,0.0075,114.8034
+"{model=llama-2-13b-chat, newnum=True, task=Data2txt, temp=0.7}",0.0211,0.9938,2.2312,0.0116,88.7369
+"{model=llama-2-13b-chat, newnum=True, slen=med, task=Data2txt}",0.0121,0.9891,2.2208,0.0066,51.0237
+"{model=llama-2-13b-chat, task=Data2txt, temp=0.7}",0.0327,0.988,2.2182,0.0179,46.1247
+"{model=llama-2-13b-chat, newnum=True, nov=low, task=Data2txt}",0.0101,0.9871,2.2162,0.0056,42.9819
+"{newnum=True, rlen=long, task=Data2txt, temp=0.7}",0.0207,0.9842,2.2098,0.0113,35.162
+"{newnum=True, rlen=med, slen=short, task=Data2txt, temp=0.7}",0.0101,0.9806,2.2017,0.0055,28.6546
+"{rlen=long, task=Data2txt, temp=0.775}",0.0116,0.9777,2.195,0.0063,24.8186
+"{newnum=True, nov=high, slen=short, task=Data2txt, temp=0.7}",0.012,0.9731,2.1848,0.0065,20.6313
+"{model=llama-2-13b-chat, rlen=long, task=Data2txt}",0.0287,0.973,2.1847,0.0156,20.5666
+"{newnum=True, nov=low, task=Data2txt, temp=0.7}",0.0137,0.9717,2.1817,0.0074,19.5961
+"{model=mistral-7B-instruct, slen=med, task=Data2txt, temp=0.7}",0.0109,0.9704,2.1788,0.0059,18.7457
+"{rlen=long, task=Data2txt, temp=0.7}",0.0361,0.9697,2.1772,0.0195,18.302
+"{model=llama-2-13b-chat, newnum=True, task=Data2txt}",0.0359,0.9695,2.1768,0.0194,18.2041
+"{newnum=True, task=Data2txt, temp=0.775}",0.0181,0.9681,2.1735,0.0098,17.3776
+"{model=mistral-7B-instruct, newnum=True, task=Data2txt}",0.0271,0.9669,2.1709,0.0146,16.757
+"{nov=mid, task=Data2txt, temp=0.775}",0.015,0.9658,2.1684,0.0081,16.2222
+"{rlen=med, slen=short, task=Data2txt, temp=0.7}",0.0176,0.9638,2.1639,0.0095,15.3071
+"{newnum=True, task=Data2txt, temp=0.7}",0.0549,0.9628,2.1617,0.0295,14.905

@@ -1,0 +1,10 @@
+antecedent,consequent,support,confidence,lift,leverage,conviction
+nov=low,HAL=yes,0.0907,0.275,0.6173,-0.0562,0.7649
+nov=mid,HAL=yes,0.1494,0.4484,1.0067,0.001,1.0054
+nov=high,HAL=yes,0.2053,0.6094,1.3681,0.0552,1.4197
+nov=low,TYPE=baseless,0.0565,0.1711,0.5222,-0.0517,0.8111
+nov=mid,TYPE=baseless,0.106,0.3183,0.9713,-0.0031,0.9862
+nov=high,TYPE=baseless,0.1652,0.4904,1.4964,0.0548,1.3192
+nov=low,TYPE=conflict,0.0573,0.1737,0.7736,-0.0168,0.9385
+nov=mid,TYPE=conflict,0.0795,0.2387,1.0629,0.0047,1.0186
+nov=high,TYPE=conflict,0.0877,0.2604,1.1596,0.0121,1.0485

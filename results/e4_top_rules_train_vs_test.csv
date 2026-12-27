@@ -1,0 +1,21 @@
+rule,train_support,train_confidence,train_lift,test_n,test_confidence,test_lift,abs_dconf
+"{model=llama-2-13b-chat, rlen=long, task=Data2txt, temp=0.7}",0.0168,0.9961,2.2364,35,1.0,2.8632,0.0039
+"{model=llama-2-13b-chat, nov=mid, task=Data2txt, temp=0.7}",0.0137,0.9952,2.2344,34,1.0,2.8632,0.0048
+"{model=llama-2-13b-chat, newnum=True, task=Data2txt, temp=0.7}",0.0211,0.9938,2.2312,51,0.9608,2.7509,0.033
+"{model=llama-2-13b-chat, newnum=True, slen=med, task=Data2txt}",0.0121,0.9891,2.2208,37,0.9459,2.7084,0.0432
+"{model=llama-2-13b-chat, task=Data2txt, temp=0.7}",0.0327,0.988,2.2182,81,0.963,2.7572,0.025
+"{model=llama-2-13b-chat, newnum=True, nov=low, task=Data2txt}",0.0101,0.9871,2.2162,19,0.8947,2.5618,0.0924
+"{newnum=True, rlen=long, task=Data2txt, temp=0.7}",0.0207,0.9842,2.2098,41,0.9756,2.7934,0.0086
+"{newnum=True, rlen=med, slen=short, task=Data2txt, temp=0.7}",0.0101,0.9806,2.2017,16,0.9375,2.6843,0.0431
+"{rlen=long, task=Data2txt, temp=0.775}",0.0116,0.9777,2.195,34,0.9412,2.6948,0.0365
+"{newnum=True, nov=high, slen=short, task=Data2txt, temp=0.7}",0.012,0.9731,2.1848,18,0.8889,2.5451,0.0842
+"{model=llama-2-13b-chat, rlen=long, task=Data2txt}",0.0287,0.973,2.1847,69,0.9565,2.7387,0.0165
+"{newnum=True, nov=low, task=Data2txt, temp=0.7}",0.0137,0.9717,2.1817,35,0.9714,2.7814,0.0003
+"{model=mistral-7B-instruct, slen=med, task=Data2txt, temp=0.7}",0.0109,0.9704,2.1788,24,1.0,2.8632,0.0296
+"{rlen=long, task=Data2txt, temp=0.7}",0.0361,0.9697,2.1772,72,0.9722,2.7837,0.0025
+"{model=llama-2-13b-chat, newnum=True, task=Data2txt}",0.0359,0.9695,2.1768,88,0.9545,2.7331,0.015
+"{newnum=True, task=Data2txt, temp=0.775}",0.0181,0.9681,2.1735,53,0.9811,2.8092,0.013
+"{model=mistral-7B-instruct, newnum=True, task=Data2txt}",0.0271,0.9669,2.1709,71,0.9437,2.7019,0.0232
+"{nov=mid, task=Data2txt, temp=0.775}",0.015,0.9658,2.1684,44,1.0,2.8632,0.0342
+"{rlen=med, slen=short, task=Data2txt, temp=0.7}",0.0176,0.9638,2.1639,33,0.9394,2.6897,0.0244
+"{newnum=True, task=Data2txt, temp=0.7}",0.0549,0.9628,2.1617,131,0.9542,2.7321,0.0086

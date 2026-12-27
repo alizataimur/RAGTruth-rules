@@ -1,0 +1,10 @@
+quantity,value
+cells,18
+cells with best feature-rule lift >= 1.5,10
+strong cells by task,QA 5; Summary 5
+max lift,3.688
+max lift cell,gpt-3.5-turbo-0613 / QA
+best Data2txt lift,1.483
+test conf > test base rate (cells),13/18
+median test n covered,9
+min / max test n covered,2 / 25

@@ -1,0 +1,9 @@
+quantity,value
+top-k,20
+P(HAL) train / test,0.445 / 0.349
+mean |test conf - train conf|,0.0271
+max |test conf - train conf|,0.0924
+rules with test conf >= minconf,20/20
+rules with test lift > 1,20/20
+median test n covered,39
+"Jaccard(top-k train, top-k mined on test)",0.176

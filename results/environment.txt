@@ -1,0 +1,10 @@
+python 3.13.18
+platform Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39
+processor x86_64
+logical CPUs 2
+RAM 7.8 GiB
+cpu Intel(R) Xeon(R) Processor @ 2.10GHz
+mlxtend 0.25.0
+pandas 3.0.5
+numpy 2.5.3
+matplotlib 3.11.2

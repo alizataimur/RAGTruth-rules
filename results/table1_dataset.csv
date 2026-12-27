@@ -1,0 +1,12 @@
+statistic,value
+Source,"RAGTruth (Niu et al., ACL 2024), MIT licence"
+Responses (transactions) N,17790
+Source passages,2965
+LLMs / tasks,6 / 3
+Distinct items,29
+Average transaction length,7.68
+Density (avg length / items),0.265
+Responses with >= 1 hallucination,0.431
+Train / test responses,15090 / 2700
+Hallucination rate train / test,0.445 / 0.349
+Train / test source passages,2515 / 450

@@ -1,0 +1,7 @@
+model,Data2txt,QA,Summary
+gpt-3.5-turbo-0613,0.263,0.076,0.057
+gpt-4-0613,0.281,0.042,0.078
+llama-2-13b-chat,0.952,0.403,0.313
+llama-2-70b-chat,0.835,0.324,0.225
+llama-2-7b-chat,0.86,0.516,0.46
+mistral-7B-instruct,0.927,0.382,0.654

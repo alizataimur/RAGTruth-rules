@@ -1,0 +1,11 @@
+quantity,value
+minsup,0.01
+minconf,0.5
+P(HAL=yes) on train,0.4454
+lift ceiling 1/P(HAL),2.245
+rules before pruning,825.0
+rules after pruning,250.0
+metadata-only rules after pruning,29.0
+"max lift, all items",2.236
+"max lift, metadata only",2.218
+pruned rules containing >= 1 text feature,221.0
