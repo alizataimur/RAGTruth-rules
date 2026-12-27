@@ -40,6 +40,27 @@ summary = pd.DataFrame([
 summary.to_csv(RESULTS / "e4_summary.csv", index=False)
 print(summary.to_string(index=False))
 
+# per task: top rules mined within the task's training data, against the shift in the task's base rate
+rows = []
+for task in ["QA", "Summary", "Data2txt"]:
+    trt, tet = train[train.task == task], test[test.task == task]
+    rt = prune(mine_rules(trt, minsup=0.02))
+    rt = rt[(rt.confidence >= RULE_MINCONF) & rt.antecedents.map(lambda a: f"task={task}" not in a or len(a) > 1)].head(10)
+    d, lt, lv = [], [], []
+    for a, c, l in zip(rt.antecedents, rt.confidence, rt.lift):
+        st_ = rule_stats(tet, a)
+        if st_["n"] > 0:
+            d.append(st_["confidence"] - c); lt.append(l); lv.append(st_["lift"])
+    rows.append(dict(task=task, base_train=trt.hal.mean(), base_test=tet.hal.mean(),
+                     base_shift=tet.hal.mean() - trt.hal.mean(), n_rules=len(d),
+                     mean_signed_dconf=sum(d) / len(d) if d else float("nan"),
+                     mean_abs_dconf=sum(abs(x) for x in d) / len(d) if d else float("nan"),
+                     mean_train_lift=sum(lt) / len(lt) if lt else float("nan"),
+                     mean_test_lift=sum(lv) / len(lv) if lv else float("nan")))
+pt = pd.DataFrame(rows)
+pt.round(4).to_csv(RESULTS / "e4_per_task.csv", index=False)
+print("\nper-task stability (top-10 rules mined within each task, minsup 2%):\n", pt.round(3).to_string(index=False))
+
 # Fig. 5: train vs test confidence of the top-k rules
 fig, ax = plt.subplots(figsize=(COL_W, 2.6))
 c, m, _ = SERIES[0]

@@ -1,0 +1,4 @@
+task,base_train,base_test,base_shift,n_rules,mean_signed_dconf,mean_abs_dconf,mean_train_lift,mean_test_lift
+QA,0.3107,0.1778,-0.1329,10,-0.1426,0.1426,2.59,3.724
+Summary,0.3115,0.2267,-0.0848,10,-0.1101,0.1167,2.7602,3.3072
+Data2txt,0.6937,0.6433,-0.0503,10,-0.0291,0.0327,1.4322,1.499

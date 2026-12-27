@@ -1,5 +1,9 @@
 """Shared mining helpers: rules with outcome-only consequents, pruning, closed/maximal counts."""
+import warnings
 import pandas as pd
+
+# mlxtend computes a "certainty" metric that divides by zero for rules with confidence 1; we do not use it
+warnings.filterwarnings("ignore", message="invalid value encountered in divide")
 from mlxtend.frequent_patterns import fpgrowth, association_rules
 from config import OUTCOME, RULE_MINSUP, PRUNE_EPS
 from features import encode

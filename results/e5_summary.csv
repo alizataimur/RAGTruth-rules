@@ -1,0 +1,7 @@
+quantity,value
+open-model responses,11860
+passages whose open-model responses use more than one temperature,2572 of 2965
+open-model hallucination rate,0.5782
+standardised spread (max - min),0.3814
+permutation p (temperature shuffled within model x task),0.0005
+permutations,2000

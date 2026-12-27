@@ -19,6 +19,7 @@ STEPS = [
     ("e2_rules.py", "E2: rules and novelty vs type (Fig. 3)"),
     ("e3_cells.py", "E3: model x task cells (Fig. 4)"),
     ("e4_stability.py", "E4: held-out stability (Fig. 5)"),
+    ("e5_temperature.py", "E5: temperature within model x task strata"),
 ]
 
 from config import RESULTS  # noqa: E402

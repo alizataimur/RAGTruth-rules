@@ -39,7 +39,8 @@ res.to_csv(RESULTS / "e1_minsup_sweep.csv", index=False)
 fig, ax = plt.subplots(figsize=(COL_W, 2.3))
 for (col, lab, dy), (c, m, ls) in zip([("frequent", "Frequent", 6), ("closed", "Closed", -6),
                                         ("maximal", "Maximal", 0)], SERIES):
-    ax.plot(res.minsup * 100, res[col], color=c, marker=m, linestyle=ls, label=lab)
+    ax.plot(res.minsup * 100, res[col], color=c, marker=m, linestyle=ls, label=lab,
+            markerfacecolor="white" if col == "closed" else c, markersize=5.5 if col == "closed" else 4.5)
     ax.annotate(lab, (res.minsup.iloc[-1] * 100, res[col].iloc[-1]), xytext=(5, dy),
                 textcoords="offset points", va="center", fontsize=7, color=INK)
 ax.set_yscale("log"); minsup_axis(ax, MINSUPS)

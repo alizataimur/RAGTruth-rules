@@ -1,0 +1,10 @@
+feature,task,q1,q2
+nov,Data2txt,0.5253,0.6051
+nov,QA,0.1923,0.3377
+nov,Summary,0.2,0.3087
+rlen,Data2txt,133.0,181.0
+rlen,QA,92.0,143.0
+rlen,Summary,89.0,124.0
+slen,Data2txt,314.0,430.0
+slen,QA,198.0,310.0
+slen,Summary,379.0,613.0

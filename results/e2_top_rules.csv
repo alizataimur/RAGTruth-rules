@@ -1,21 +1,21 @@
 antecedents,support,confidence,lift,leverage,conviction
-"{model=llama-2-13b-chat, rlen=long, task=Data2txt, temp=0.7}",0.0168,0.9961,2.2364,0.0093,140.8698
-"{model=llama-2-13b-chat, nov=mid, task=Data2txt, temp=0.7}",0.0137,0.9952,2.2344,0.0075,114.8034
-"{model=llama-2-13b-chat, newnum=True, task=Data2txt, temp=0.7}",0.0211,0.9938,2.2312,0.0116,88.7369
-"{model=llama-2-13b-chat, newnum=True, slen=med, task=Data2txt}",0.0121,0.9891,2.2208,0.0066,51.0237
+"{model=llama-2-13b-chat, rlen=long, task=Data2txt, temp=0.7}",0.0162,0.9959,2.2361,0.009,136.433
+"{model=llama-2-13b-chat, nov=mid, task=Data2txt, temp=0.7}",0.0127,0.9948,2.2336,0.007,107.0389
+"{model=llama-2-13b-chat, newnum=True, task=Data2txt, temp=0.7}",0.0221,0.994,2.2318,0.0122,93.1738
+"{model=llama-2-13b-chat, newnum=True, slen=med, task=Data2txt}",0.0127,0.9897,2.2221,0.007,53.7968
 "{model=llama-2-13b-chat, task=Data2txt, temp=0.7}",0.0327,0.988,2.2182,0.0179,46.1247
-"{model=llama-2-13b-chat, newnum=True, nov=low, task=Data2txt}",0.0101,0.9871,2.2162,0.0056,42.9819
-"{newnum=True, rlen=long, task=Data2txt, temp=0.7}",0.0207,0.9842,2.2098,0.0113,35.162
-"{newnum=True, rlen=med, slen=short, task=Data2txt, temp=0.7}",0.0101,0.9806,2.2017,0.0055,28.6546
-"{rlen=long, task=Data2txt, temp=0.775}",0.0116,0.9777,2.195,0.0063,24.8186
-"{newnum=True, nov=high, slen=short, task=Data2txt, temp=0.7}",0.012,0.9731,2.1848,0.0065,20.6313
-"{model=llama-2-13b-chat, rlen=long, task=Data2txt}",0.0287,0.973,2.1847,0.0156,20.5666
-"{newnum=True, nov=low, task=Data2txt, temp=0.7}",0.0137,0.9717,2.1817,0.0074,19.5961
-"{model=mistral-7B-instruct, slen=med, task=Data2txt, temp=0.7}",0.0109,0.9704,2.1788,0.0059,18.7457
-"{rlen=long, task=Data2txt, temp=0.7}",0.0361,0.9697,2.1772,0.0195,18.302
-"{model=llama-2-13b-chat, newnum=True, task=Data2txt}",0.0359,0.9695,2.1768,0.0194,18.2041
-"{newnum=True, task=Data2txt, temp=0.775}",0.0181,0.9681,2.1735,0.0098,17.3776
-"{model=mistral-7B-instruct, newnum=True, task=Data2txt}",0.0271,0.9669,2.1709,0.0146,16.757
-"{nov=mid, task=Data2txt, temp=0.775}",0.015,0.9658,2.1684,0.0081,16.2222
-"{rlen=med, slen=short, task=Data2txt, temp=0.7}",0.0176,0.9638,2.1639,0.0095,15.3071
-"{newnum=True, task=Data2txt, temp=0.7}",0.0549,0.9628,2.1617,0.0295,14.905
+"{model=llama-2-13b-chat, newnum=True, nov=mid, task=Data2txt}",0.0144,0.9864,2.2146,0.0079,40.6711
+"{newnum=True, rlen=long, task=Data2txt, temp=0.7}",0.0215,0.9848,2.2111,0.0118,36.4931
+"{model=llama-2-13b-chat, nov=mid, rlen=long, task=Data2txt}",0.011,0.9822,2.2053,0.006,31.2428
+"{newnum=True, rlen=med, slen=short, task=Data2txt, temp=0.7}",0.0101,0.9808,2.202,0.0055,28.8395
+"{model=llama-2-13b-chat, newnum=True, rlen=long, task=Data2txt}",0.0203,0.9776,2.195,0.011,24.7988
+"{rlen=long, task=Data2txt, temp=0.775}",0.0115,0.9774,2.1945,0.0062,24.5413
+"{nov=high, rlen=long, task=Data2txt, temp=0.7}",0.0154,0.9748,2.1886,0.0083,21.9994
+"{model=llama-2-13b-chat, rlen=long, task=Data2txt}",0.028,0.9724,2.1833,0.0152,20.1045
+"{newnum=True, nov=mid, task=Data2txt, temp=0.7}",0.0179,0.9712,2.1806,0.0097,19.2725
+"{model=llama-2-13b-chat, nov=mid, task=Data2txt}",0.0223,0.9711,2.1803,0.0121,19.1894
+"{model=mistral-7B-instruct, slen=med, task=Data2txt, temp=0.7}",0.011,0.9708,2.1796,0.006,18.9675
+"{model=llama-2-13b-chat, newnum=True, task=Data2txt}",0.0372,0.9706,2.1792,0.0201,18.8566
+"{rlen=long, task=Data2txt, temp=0.7}",0.0349,0.9687,2.175,0.0189,17.7474
+"{newnum=True, task=Data2txt, temp=0.775}",0.0182,0.9683,2.1741,0.0098,17.5009
+"{model=mistral-7B-instruct, newnum=True, task=Data2txt}",0.0272,0.9671,2.1712,0.0147,16.8362

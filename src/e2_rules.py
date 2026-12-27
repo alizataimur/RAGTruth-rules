@@ -7,6 +7,8 @@ from features import load_frame
 from mlxtend.frequent_patterns import fpgrowth, association_rules
 from features import encode
 from mining import mine_rules, prune, fmt
+from stats import cluster_bootstrap, bootstrap_lift_difference
+from features import bin_edges
 from plotstyle import SERIES, COL_W, INK, save
 
 df = load_frame()
@@ -38,6 +40,23 @@ top["antecedents"] = top.antecedents.map(fmt)
 top.round(4).to_csv(RESULTS / "e2_top_rules.csv", index=False)
 print("\ntop 10 pruned rules:\n", top.head(10).round(3).to_string(index=False))
 
+# best two pruned rules per task, with 95% cluster-bootstrap intervals (resampling source passages)
+Xt, _ = encode(train)
+per_task = []
+for task in ["QA", "Summary", "Data2txt"]:
+    sub = pruned[pruned.antecedents.map(lambda a: f"task={task}" in a)].head(2)
+    for a, sup_, c, l, lv, cv in zip(sub.antecedents, sub.support, sub.confidence, sub.lift, sub.leverage, sub.conviction):
+        mask = Xt[list(a)].all(axis=1).values
+        ci = cluster_bootstrap(mask, Xt["HAL=yes"].values, train.source_id.values)
+        per_task.append(dict(task=task, antecedents=fmt(a), support=sup_, confidence=c, lift=l, leverage=lv,
+                             conviction=cv, conf_lo=ci["conf_lo"], conf_hi=ci["conf_hi"],
+                             lift_lo=ci["lift_lo"], lift_hi=ci["lift_hi"]))
+pt = pd.DataFrame(per_task)
+pt.round(4).to_csv(RESULTS / "e2_top_rules_per_task.csv", index=False)
+print("\nbest pruned rules per task (95% cluster-bootstrap CI):\n", pt.round(3).to_string(index=False))
+share_d2t = pruned.head(20).antecedents.map(lambda a: "task=Data2txt" in a and "model=llama-2-13b-chat" in a).mean()
+print(f"share of top-20 pruned rules that are Llama-2-13B on Data2txt: {share_d2t:.2f}")
+
 # novelty bin -> hallucination type (single-item antecedents, all measures)
 rows = []
 for target in ["HAL=yes", "TYPE=baseless", "TYPE=conflict"]:
@@ -50,7 +69,19 @@ for target in ["HAL=yes", "TYPE=baseless", "TYPE=conflict"]:
                              confidence=h.confidence, lift=h.lift, leverage=h.leverage,
                              conviction=h.conviction))
 nov = pd.DataFrame(rows)
+hi = Xt["nov=high"].values
+for target in ["TYPE=baseless", "TYPE=conflict", "HAL=yes"]:
+    ci = cluster_bootstrap(hi, Xt[target].values, train.source_id.values)
+    k = (nov.antecedent == "nov=high") & (nov.consequent == target)
+    nov.loc[k, "lift_lo"], nov.loc[k, "lift_hi"] = ci["lift_lo"], ci["lift_hi"]
 nov.round(4).to_csv(RESULTS / "e2_novelty_by_type.csv", index=False)
+d_lo, d_hi = bootstrap_lift_difference(hi, Xt["TYPE=baseless"].values, hi, Xt["TYPE=conflict"].values,
+                                       train.source_id.values)
+pd.DataFrame([("lift(nov=high->baseless) - lift(nov=high->conflict), 95% CI low", round(d_lo, 4)),
+              ("same, 95% CI high", round(d_hi, 4))], columns=["quantity", "value"]).to_csv(
+    RESULTS / "e2_novelty_type_difference.csv", index=False)
+print(f"lift difference baseless - conflict for nov=high: 95% CI [{d_lo:.3f}, {d_hi:.3f}]")
+bin_edges(df).round(4).to_csv(RESULTS / "bin_edges_train.csv", index=False)
 print("\nnovelty -> outcome:\n", nov.round(3).to_string(index=False))
 
 # lift versus confidence: all rules among condition items and HAL (any consequent)

@@ -12,8 +12,8 @@ Ten responses drawn with `df.sample(n=10, random_state=2027)`.
 | 6 | 16202 | HAL=no, model=mistral-7B-instruct, newnum=False, nov=high, rlen=short, slen=short, task=QA, temp=0.775 |
 | 7 | 9286 | HAL=yes, model=llama-2-13b-chat, newnum=True, nov=low, rlen=long, slen=long, task=Data2txt, temp=0.7 |
 | 8 | 14480 | HAL=no, model=mistral-7B-instruct, newnum=False, nov=low, rlen=med, slen=long, task=QA, temp=0.85 |
-| 9 | 6083 | HAL=yes, model=llama-2-70b-chat, newnum=False, nov=high, rlen=med, slen=med, task=Data2txt, temp=0.7 |
-| 10 | 11512 | HAL=yes, model=llama-2-13b-chat, newnum=True, nov=low, rlen=med, slen=short, task=Data2txt, temp=0.775 |
+| 9 | 6083 | HAL=yes, model=llama-2-70b-chat, newnum=False, nov=mid, rlen=med, slen=med, task=Data2txt, temp=0.7 |
+| 10 | 11512 | HAL=yes, model=llama-2-13b-chat, newnum=True, nov=mid, rlen=med, slen=short, task=Data2txt, temp=0.775 |
 
 A = {newnum=True}, Y = {HAL=yes}, N = 10
 

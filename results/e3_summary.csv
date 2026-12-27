@@ -1,10 +1,16 @@
 quantity,value
 cells,18
 cells with best feature-rule lift >= 1.5,10
-strong cells by task,QA 5; Summary 5
-max lift,3.688
-max lift cell,gpt-3.5-turbo-0613 / QA
-best Data2txt lift,1.483
-test conf > test base rate (cells),13/18
-median test n covered,9
-min / max test n covered,2 / 25
+permutations per cell,2000
+cells with lift >= 1.5 and permutation p < 0.05,8
+strong cells not significant,gpt-3.5-turbo-0613 / Data2txt; gpt-4-0613 / QA
+cells with permutation p < 0.05 (any lift),10
+cells significant after Holm correction,8
+candidates per cell (min / max),38 / 56
+strong cells by task,QA 6; Summary 3; Data2txt 1
+max lift,3.665
+max lift cell,gpt-4-0613 / Summary
+best Data2txt lift,1.625
+test conf > test base rate (cells),12/18
+median test n covered,8
+min / max test n covered,2 / 23
